@@ -4,12 +4,15 @@ Positional Encoding Cross-Attention ResNet50 framework for lung cancer classific
 
 ## Datasets
 
-### Lung Histopathology (LC25000)
-Original Dataset:
+1. Lung Histopathology Dataset (LC25000)
+
+Original paper:
 https://arxiv.org/abs/1912.12142
 
-Download:
-https://academictorrents.com/details/7a638ed187a6180fd6e464b3666a6ea0499af4af
+Public access repository:
+https://www.kaggle.com/datasets/andrewmvd/lung-and-colon-cancer-histopathological-images
+
+Note: The LC25000 dataset was originally created and released by Borkowski et al. (2019). Public repositories such as Kaggle or other mirrors are used only for data distribution and do not represent the original dataset source.
 
 ### Chest CT Scan Images
 https://www.kaggle.com/datasets/mohamedhanyyy/chest-ctscan-images
