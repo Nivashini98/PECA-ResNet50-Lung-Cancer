@@ -18,7 +18,17 @@ Note: The LC25000 dataset was originally created and released by Borkowski et al
 https://www.kaggle.com/datasets/mohamedhanyyy/chest-ctscan-images
 
 ## Contact
+1. CT Scan Dataset
+
+Download:
+https://drive.google.com/file/d/1Q4M_15wlE-0udHCSzN6qeYzVGF3_T0D6/view?usp=drive_link
+
+2. Histopathological Dataset
+
+Download:
+https://drive.google.com/file/d/1ZMJ6dN31hz8oB8UJc287n0V2BXth47Wa/view?usp=drive_link
 
 A. Nivashini
 
 Email: nivashiniamirthappa98@gmail.com
+
